@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Base de Datos de Drones</title>
+</head>
+<body>
+  <h1>Catálogo de Drones</h1>
+  <button id="btn-cargar">Cargar Datos de Supabase</button>
+
+  <table style="border-collapse: collapse; border: 1px solid black; margin-top: 20px; width: 100%; text-align: left;">
+    <thead>
+      <tr>
+        <th style="border: 1px solid black; padding: 10px;">ID</th>
+        <th style="border: 1px solid black; padding: 10px;">Modelo</th>
+        <th style="border: 1px solid black; padding: 10px;">Marca</th>
+        <th style="border: 1px solid black; padding: 10px;">Precio</th>
+        <th style="border: 1px solid black; padding: 10px;">Cámara</th>
+      </tr>
+    </thead>
+    
+    <tbody id="cuerpo-tabla">
+    </tbody>
+
+  </table> 
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
