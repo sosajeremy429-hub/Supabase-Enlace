@@ -1,42 +1,13 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Base de Datos de Drones</title>
-</head>
-<body>
-  <h1>Catálogo de Drones</h1>
-  
-  <div id="formulario-contenedor" style="margin-bottom: 20px; border: 1px solid #ccc; padding: 15px;">
-    <h3 id="titulo-formulario">Agregar Drone</h3>
-    <form id="formulario-drones">
-      <input type="hidden" id="drone-id">
-      <input type="text" id="modelo" placeholder="Modelo" required>
-      <input type="text" id="marca" placeholder="Marca" required>
-      <input type="number" id="precio" placeholder="Precio" required>
-      <input type="text" id="camara" placeholder="Cámara" required>
-      <button type="submit" id="btn-guardar">Guardar</button>
-      <button type="button" id="btn-cancelar" style="display:none;">Cancelar</button>
-    </form>
-  </div>
-
-  <button id="btn-cargar">Cargar Datos de Supabase</button>
-
-  <table style="border-collapse: collapse; border: 1px solid black; margin-top: 20px; width: 100%; text-align: left;">
-    <thead>
-      <tr>
-        <th style="border: 1px solid black; padding: 10px;">ID</th>
-        <th style="border: 1px solid black; padding: 10px;">Modelo</th>
-        <th style="border: 1px solid black; padding: 10px;">Marca</th>
-        <th style="border: 1px solid black; padding: 10px;">Precio</th>
-        <th style="border: 1px solid black; padding: 10px;">Cámara</th>
-        <th style="border: 1px solid black; padding: 10px;">Acciones</th>
-      </tr>
-    </thead>
-    <tbody id="cuerpo-tabla"></tbody>
-  </table> 
-
-  <script type="module" src="/src/main.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vite App</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>
